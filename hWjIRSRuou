@@ -1,0 +1,25 @@
+```python
+import random
+
+students = ["Alice", "Bob", "Charlie", "David", "Eve"]
+random.shuffle(students)
+
+print("Random order of students:")
+for student in students:
+    print(student)
+
+random_num = random.randint(1, 100)
+print(f"Random number between 1 and 100: {random_num}")
+
+colors = ["red", "blue", "green", "yellow", "purple"]
+random_color = random.choice(colors)
+print(f"Random color: {random_color}")
+
+random_letters = random.choices("abcdefghijklmnopqrstuvwxyz", k=5)
+print("Random letters:")
+for letter in random_letters:
+    print(letter)
+
+random_boolean = random.choice([True, False])
+print(f"Random boolean value: {random_boolean}")
+```
